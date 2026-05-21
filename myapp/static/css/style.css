@@ -1,0 +1,94 @@
+body{
+    font-family: Arial,saans-serif;
+    background: rgb(233, 109, 109);
+    margin:0;
+    padding:0;
+}
+h1{
+    text-align: center;
+    margin-bottom:20px ;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 10px;
+    overflow:hidden;
+}
+
+table th {
+    background: rgb(165, 34, 78);
+    color:white;
+    padding: 12px;
+}
+
+table td {
+    text-align: center;
+    padding: 10px;
+}
+h1{
+    text-align: center;
+}
+.btn-edit{
+    background: blue;
+    color: white;
+    padding: 5px;
+}
+.btn-delete{
+    background: black;
+    color:white;
+    padding:5px;
+}
+.btn-add{
+    background: rgb(139, 31, 31);
+    color:white;
+    padding:5px;
+}
+a{
+    text-decoration:none;
+    padding:6px 12px;
+    border-radius: 6px;
+    margin: 2px;
+    display: inline-block;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+ a:hover{
+    /* opacity:0.85; */
+    /* transform: scale(1,05); */
+    background: pink;
+ }
+
+ .form-box{
+    display:flex;
+    flex-direction: column;
+ }
+
+ label{
+    font-weight: bold;
+ }
+
+  input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    outline:none;
+  }
+  button{
+    padding: 12px;
+    background:#0b0f0c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  button:hover{
+    background: #4a13a3;
+  }
+
+
